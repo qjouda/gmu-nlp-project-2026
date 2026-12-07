@@ -1,0 +1,241 @@
+question_id,question,method,gold_url,gold_rank,recall_at_3,recall_at_5,recall_at_10,reciprocal_rank
+Q006,How many credits is ACCT 331?,tfidf,https://catalog.gmu.edu/courses/acct/,4,0,1,1,0.25
+Q006,How many credits is ACCT 331?,bm25,https://catalog.gmu.edu/courses/acct/,2,1,1,1,0.5
+Q006,How many credits is ACCT 331?,dense,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q006,How many credits is ACCT 331?,hybrid,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q007,How many credits is ACCT 332?,tfidf,https://catalog.gmu.edu/courses/acct/,2,1,1,1,0.5
+Q007,How many credits is ACCT 332?,bm25,https://catalog.gmu.edu/courses/acct/,3,1,1,1,0.3333333333333333
+Q007,How many credits is ACCT 332?,dense,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q007,How many credits is ACCT 332?,hybrid,https://catalog.gmu.edu/courses/acct/,4,0,1,1,0.25
+Q008,How many credits is ACCT 351?,tfidf,https://catalog.gmu.edu/courses/acct/,2,1,1,1,0.5
+Q008,How many credits is ACCT 351?,bm25,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q008,How many credits is ACCT 351?,dense,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q008,How many credits is ACCT 351?,hybrid,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q009,How many credits is ACCT 361?,tfidf,https://catalog.gmu.edu/courses/acct/,2,1,1,1,0.5
+Q009,How many credits is ACCT 361?,bm25,https://catalog.gmu.edu/courses/acct/,3,1,1,1,0.3333333333333333
+Q009,How many credits is ACCT 361?,dense,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q009,How many credits is ACCT 361?,hybrid,https://catalog.gmu.edu/courses/acct/,3,1,1,1,0.3333333333333333
+Q010,How many credits is ACCT 370?,tfidf,https://catalog.gmu.edu/courses/acct/,4,0,1,1,0.25
+Q010,How many credits is ACCT 370?,bm25,https://catalog.gmu.edu/courses/acct/,4,0,1,1,0.25
+Q010,How many credits is ACCT 370?,dense,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q010,How many credits is ACCT 370?,hybrid,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q011,How many credits is ACCT 372?,tfidf,https://catalog.gmu.edu/courses/acct/,6,0,0,1,0.16666666666666666
+Q011,How many credits is ACCT 372?,bm25,https://catalog.gmu.edu/courses/acct/,5,0,1,1,0.2
+Q011,How many credits is ACCT 372?,dense,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q011,How many credits is ACCT 372?,hybrid,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q012,How many credits is ACCT 390?,tfidf,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q012,How many credits is ACCT 390?,bm25,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q012,How many credits is ACCT 390?,dense,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q012,How many credits is ACCT 390?,hybrid,https://catalog.gmu.edu/courses/acct/,2,1,1,1,0.5
+Q013,How many credits is ACCT 408?,tfidf,https://catalog.gmu.edu/courses/acct/,3,1,1,1,0.3333333333333333
+Q013,How many credits is ACCT 408?,bm25,https://catalog.gmu.edu/courses/acct/,4,0,1,1,0.25
+Q013,How many credits is ACCT 408?,dense,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q013,How many credits is ACCT 408?,hybrid,https://catalog.gmu.edu/courses/acct/,2,1,1,1,0.5
+Q014,How many credits is ACCT 411?,tfidf,https://catalog.gmu.edu/courses/acct/,2,1,1,1,0.5
+Q014,How many credits is ACCT 411?,bm25,https://catalog.gmu.edu/courses/acct/,3,1,1,1,0.3333333333333333
+Q014,How many credits is ACCT 411?,dense,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q014,How many credits is ACCT 411?,hybrid,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q015,How many credits is ACCT 433?,tfidf,https://catalog.gmu.edu/courses/acct/,4,0,1,1,0.25
+Q015,How many credits is ACCT 433?,bm25,https://catalog.gmu.edu/courses/acct/,5,0,1,1,0.2
+Q015,How many credits is ACCT 433?,dense,https://catalog.gmu.edu/courses/acct/,3,1,1,1,0.3333333333333333
+Q015,How many credits is ACCT 433?,hybrid,https://catalog.gmu.edu/courses/acct/,2,1,1,1,0.5
+Q016,How many credits is ACCT 441?,tfidf,https://catalog.gmu.edu/courses/acct/,2,1,1,1,0.5
+Q016,How many credits is ACCT 441?,bm25,https://catalog.gmu.edu/courses/acct/,2,1,1,1,0.5
+Q016,How many credits is ACCT 441?,dense,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q016,How many credits is ACCT 441?,hybrid,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q017,How many credits is ACCT 451?,tfidf,https://catalog.gmu.edu/courses/acct/,3,1,1,1,0.3333333333333333
+Q017,How many credits is ACCT 451?,bm25,https://catalog.gmu.edu/courses/acct/,2,1,1,1,0.5
+Q017,How many credits is ACCT 451?,dense,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q017,How many credits is ACCT 451?,hybrid,https://catalog.gmu.edu/courses/acct/,2,1,1,1,0.5
+Q018,How many credits is ACCT 461?,tfidf,https://catalog.gmu.edu/courses/acct/,4,0,1,1,0.25
+Q018,How many credits is ACCT 461?,bm25,https://catalog.gmu.edu/courses/acct/,6,0,0,1,0.16666666666666666
+Q018,How many credits is ACCT 461?,dense,https://catalog.gmu.edu/courses/acct/,3,1,1,1,0.3333333333333333
+Q018,How many credits is ACCT 461?,hybrid,https://catalog.gmu.edu/courses/acct/,2,1,1,1,0.5
+Q019,How many credits is ACCT 462?,tfidf,https://catalog.gmu.edu/courses/acct/,2,1,1,1,0.5
+Q019,How many credits is ACCT 462?,bm25,https://catalog.gmu.edu/courses/acct/,4,0,1,1,0.25
+Q019,How many credits is ACCT 462?,dense,https://catalog.gmu.edu/courses/acct/,3,1,1,1,0.3333333333333333
+Q019,How many credits is ACCT 462?,hybrid,https://catalog.gmu.edu/courses/acct/,3,1,1,1,0.3333333333333333
+Q020,How many credits is ACCT 472?,tfidf,https://catalog.gmu.edu/courses/acct/,3,1,1,1,0.3333333333333333
+Q020,How many credits is ACCT 472?,bm25,https://catalog.gmu.edu/courses/acct/,2,1,1,1,0.5
+Q020,How many credits is ACCT 472?,dense,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q020,How many credits is ACCT 472?,hybrid,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q021,How many credits is ACCT 491?,tfidf,https://catalog.gmu.edu/courses/acct/,4,0,1,1,0.25
+Q021,How many credits is ACCT 491?,bm25,https://catalog.gmu.edu/courses/acct/,2,1,1,1,0.5
+Q021,How many credits is ACCT 491?,dense,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q021,How many credits is ACCT 491?,hybrid,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q022,How many credits is ACCT 492?,tfidf,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q022,How many credits is ACCT 492?,bm25,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q022,How many credits is ACCT 492?,dense,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q022,How many credits is ACCT 492?,hybrid,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q023,How many credits is ACCT 493?,tfidf,https://catalog.gmu.edu/courses/acct/,4,0,1,1,0.25
+Q023,How many credits is ACCT 493?,bm25,https://catalog.gmu.edu/courses/acct/,4,0,1,1,0.25
+Q023,How many credits is ACCT 493?,dense,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q023,How many credits is ACCT 493?,hybrid,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q024,How many credits is ACCT 499?,tfidf,https://catalog.gmu.edu/courses/acct/,3,1,1,1,0.3333333333333333
+Q024,How many credits is ACCT 499?,bm25,https://catalog.gmu.edu/courses/acct/,3,1,1,1,0.3333333333333333
+Q024,How many credits is ACCT 499?,dense,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q024,How many credits is ACCT 499?,hybrid,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q025,How many credits is ACCT 520?,tfidf,https://catalog.gmu.edu/courses/acct/,2,1,1,1,0.5
+Q025,How many credits is ACCT 520?,bm25,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q025,How many credits is ACCT 520?,dense,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q025,How many credits is ACCT 520?,hybrid,https://catalog.gmu.edu/courses/acct/,1,1,1,1,1.0
+Q031,How many total credits are required for LLM in U.S. Law?,tfidf,https://catalog.gmu.edu/colleges-schools/antonin-scalia-law-school/llm-us-law/,1,1,1,1,1.0
+Q031,How many total credits are required for LLM in U.S. Law?,bm25,https://catalog.gmu.edu/colleges-schools/antonin-scalia-law-school/llm-us-law/,1,1,1,1,1.0
+Q031,How many total credits are required for LLM in U.S. Law?,dense,https://catalog.gmu.edu/colleges-schools/antonin-scalia-law-school/llm-us-law/,1,1,1,1,1.0
+Q031,How many total credits are required for LLM in U.S. Law?,hybrid,https://catalog.gmu.edu/colleges-schools/antonin-scalia-law-school/llm-us-law/,1,1,1,1,1.0
+Q032,"How many total credits are required for Accounting, MS?",tfidf,https://catalog.gmu.edu/colleges-schools/business/accounting-ms/,2,1,1,1,0.5
+Q032,"How many total credits are required for Accounting, MS?",bm25,https://catalog.gmu.edu/colleges-schools/business/accounting-ms/,6,0,0,1,0.16666666666666666
+Q032,"How many total credits are required for Accounting, MS?",dense,https://catalog.gmu.edu/colleges-schools/business/accounting-ms/,1,1,1,1,1.0
+Q032,"How many total credits are required for Accounting, MS?",hybrid,https://catalog.gmu.edu/colleges-schools/business/accounting-ms/,2,1,1,1,0.5
+Q033,"How many total credits are required for Business Administration, MBA?",tfidf,https://catalog.gmu.edu/colleges-schools/business/business-administration-mba/,1,1,1,1,1.0
+Q033,"How many total credits are required for Business Administration, MBA?",bm25,https://catalog.gmu.edu/colleges-schools/business/business-administration-mba/,1,1,1,1,1.0
+Q033,"How many total credits are required for Business Administration, MBA?",dense,https://catalog.gmu.edu/colleges-schools/business/business-administration-mba/,1,1,1,1,1.0
+Q033,"How many total credits are required for Business Administration, MBA?",hybrid,https://catalog.gmu.edu/colleges-schools/business/business-administration-mba/,1,1,1,1,1.0
+Q034,"How many total credits are required for Business Analytics, MS?",tfidf,https://catalog.gmu.edu/colleges-schools/business/business-analytics-ms/,1,1,1,1,1.0
+Q034,"How many total credits are required for Business Analytics, MS?",bm25,https://catalog.gmu.edu/colleges-schools/business/business-analytics-ms/,6,0,0,1,0.16666666666666666
+Q034,"How many total credits are required for Business Analytics, MS?",dense,https://catalog.gmu.edu/colleges-schools/business/business-analytics-ms/,1,1,1,1,1.0
+Q034,"How many total credits are required for Business Analytics, MS?",hybrid,https://catalog.gmu.edu/colleges-schools/business/business-analytics-ms/,1,1,1,1,1.0
+Q035,"How many total credits are required for Business, BS?",tfidf,https://catalog.gmu.edu/colleges-schools/business/business-bs/,1,1,1,1,1.0
+Q035,"How many total credits are required for Business, BS?",bm25,https://catalog.gmu.edu/colleges-schools/business/business-bs/,3,1,1,1,0.3333333333333333
+Q035,"How many total credits are required for Business, BS?",dense,https://catalog.gmu.edu/colleges-schools/business/business-bs/,1,1,1,1,1.0
+Q035,"How many total credits are required for Business, BS?",hybrid,https://catalog.gmu.edu/colleges-schools/business/business-bs/,1,1,1,1,1.0
+Q036,"How many total credits are required for Business, PhD?",tfidf,https://catalog.gmu.edu/colleges-schools/business/business-phd/,1,1,1,1,1.0
+Q036,"How many total credits are required for Business, PhD?",bm25,https://catalog.gmu.edu/colleges-schools/business/business-phd/,1,1,1,1,1.0
+Q036,"How many total credits are required for Business, PhD?",dense,https://catalog.gmu.edu/colleges-schools/business/business-phd/,1,1,1,1,1.0
+Q036,"How many total credits are required for Business, PhD?",hybrid,https://catalog.gmu.edu/colleges-schools/business/business-phd/,1,1,1,1,1.0
+Q037,"How many total credits are required for Finance, MS?",tfidf,https://catalog.gmu.edu/colleges-schools/business/finance-ms/,1,1,1,1,1.0
+Q037,"How many total credits are required for Finance, MS?",bm25,https://catalog.gmu.edu/colleges-schools/business/finance-ms/,2,1,1,1,0.5
+Q037,"How many total credits are required for Finance, MS?",dense,https://catalog.gmu.edu/colleges-schools/business/finance-ms/,1,1,1,1,1.0
+Q037,"How many total credits are required for Finance, MS?",hybrid,https://catalog.gmu.edu/colleges-schools/business/finance-ms/,1,1,1,1,1.0
+Q038,"How many total credits are required for Management, MS?",tfidf,https://catalog.gmu.edu/colleges-schools/business/management-ms/,0,0,0,0,0.0
+Q038,"How many total credits are required for Management, MS?",bm25,https://catalog.gmu.edu/colleges-schools/business/management-ms/,0,0,0,0,0.0
+Q038,"How many total credits are required for Management, MS?",dense,https://catalog.gmu.edu/colleges-schools/business/management-ms/,2,1,1,1,0.5
+Q038,"How many total credits are required for Management, MS?",hybrid,https://catalog.gmu.edu/colleges-schools/business/management-ms/,3,1,1,1,0.3333333333333333
+Q039,"How many total credits are required for Real Estate Development, MS?",tfidf,https://catalog.gmu.edu/colleges-schools/business/real-estate-development-ms/,1,1,1,1,1.0
+Q039,"How many total credits are required for Real Estate Development, MS?",bm25,https://catalog.gmu.edu/colleges-schools/business/real-estate-development-ms/,1,1,1,1,1.0
+Q039,"How many total credits are required for Real Estate Development, MS?",dense,https://catalog.gmu.edu/colleges-schools/business/real-estate-development-ms/,1,1,1,1,1.0
+Q039,"How many total credits are required for Real Estate Development, MS?",hybrid,https://catalog.gmu.edu/colleges-schools/business/real-estate-development-ms/,1,1,1,1,1.0
+Q040,"How many total credits are required for Technology Management, MS?",tfidf,https://catalog.gmu.edu/colleges-schools/business/technology-management-ms/,3,1,1,1,0.3333333333333333
+Q040,"How many total credits are required for Technology Management, MS?",bm25,https://catalog.gmu.edu/colleges-schools/business/technology-management-ms/,9,0,0,1,0.1111111111111111
+Q040,"How many total credits are required for Technology Management, MS?",dense,https://catalog.gmu.edu/colleges-schools/business/technology-management-ms/,1,1,1,1,1.0
+Q040,"How many total credits are required for Technology Management, MS?",hybrid,https://catalog.gmu.edu/colleges-schools/business/technology-management-ms/,1,1,1,1,1.0
+Q041,"How many total credits are required for Counseling, MEd?",tfidf,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/counseling-med/,7,0,0,1,0.14285714285714285
+Q041,"How many total credits are required for Counseling, MEd?",bm25,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/counseling-med/,1,1,1,1,1.0
+Q041,"How many total credits are required for Counseling, MEd?",dense,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/counseling-med/,1,1,1,1,1.0
+Q041,"How many total credits are required for Counseling, MEd?",hybrid,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/counseling-med/,1,1,1,1,1.0
+Q042,"How many total credits are required for Educational Psychology, MS?",tfidf,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/educational-psychology-ms/,1,1,1,1,1.0
+Q042,"How many total credits are required for Educational Psychology, MS?",bm25,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/educational-psychology-ms/,1,1,1,1,1.0
+Q042,"How many total credits are required for Educational Psychology, MS?",dense,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/educational-psychology-ms/,1,1,1,1,1.0
+Q042,"How many total credits are required for Educational Psychology, MS?",hybrid,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/educational-psychology-ms/,1,1,1,1,1.0
+Q043,"How many total credits are required for Leadership and Human Development, MEd?",tfidf,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/leadership-human-development-med/,3,1,1,1,0.3333333333333333
+Q043,"How many total credits are required for Leadership and Human Development, MEd?",bm25,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/leadership-human-development-med/,1,1,1,1,1.0
+Q043,"How many total credits are required for Leadership and Human Development, MEd?",dense,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/leadership-human-development-med/,1,1,1,1,1.0
+Q043,"How many total credits are required for Leadership and Human Development, MEd?",hybrid,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/leadership-human-development-med/,1,1,1,1,1.0
+Q044,"How many total credits are required for Learning Design and Technology, MS?",tfidf,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/learning-design-technology-ms/,1,1,1,1,1.0
+Q044,"How many total credits are required for Learning Design and Technology, MS?",bm25,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/learning-design-technology-ms/,1,1,1,1,1.0
+Q044,"How many total credits are required for Learning Design and Technology, MS?",dense,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/learning-design-technology-ms/,1,1,1,1,1.0
+Q044,"How many total credits are required for Learning Design and Technology, MS?",hybrid,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/learning-design-technology-ms/,1,1,1,1,1.0
+Q045,"How many total credits are required for Psychology, MA (CEHD)?",tfidf,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/psychology-ma/,2,1,1,1,0.5
+Q045,"How many total credits are required for Psychology, MA (CEHD)?",bm25,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/psychology-ma/,1,1,1,1,1.0
+Q045,"How many total credits are required for Psychology, MA (CEHD)?",dense,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/psychology-ma/,1,1,1,1,1.0
+Q045,"How many total credits are required for Psychology, MA (CEHD)?",hybrid,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/psychology-ma/,1,1,1,1,1.0
+Q046,"How many total credits are required for School Psychology, EdS?",tfidf,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/school-psychology-eds/,1,1,1,1,1.0
+Q046,"How many total credits are required for School Psychology, EdS?",bm25,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/school-psychology-eds/,1,1,1,1,1.0
+Q046,"How many total credits are required for School Psychology, EdS?",dense,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/school-psychology-eds/,1,1,1,1,1.0
+Q046,"How many total credits are required for School Psychology, EdS?",hybrid,https://catalog.gmu.edu/colleges-schools/education-human-development/counseling-leadership-educational-sciences/school-psychology-eds/,1,1,1,1,1.0
+Q047,"How many total credits are required for Education, PhD?",tfidf,https://catalog.gmu.edu/colleges-schools/education-human-development/education-phd/,1,1,1,1,1.0
+Q047,"How many total credits are required for Education, PhD?",bm25,https://catalog.gmu.edu/colleges-schools/education-human-development/education-phd/,1,1,1,1,1.0
+Q047,"How many total credits are required for Education, PhD?",dense,https://catalog.gmu.edu/colleges-schools/education-human-development/education-phd/,1,1,1,1,1.0
+Q047,"How many total credits are required for Education, PhD?",hybrid,https://catalog.gmu.edu/colleges-schools/education-human-development/education-phd/,1,1,1,1,1.0
+Q048,"How many total credits are required for Athletic Training, MS?",tfidf,https://catalog.gmu.edu/colleges-schools/education-human-development/kinesiology-sport-hospitality-management/athletic-training-ms/,1,1,1,1,1.0
+Q048,"How many total credits are required for Athletic Training, MS?",bm25,https://catalog.gmu.edu/colleges-schools/education-human-development/kinesiology-sport-hospitality-management/athletic-training-ms/,1,1,1,1,1.0
+Q048,"How many total credits are required for Athletic Training, MS?",dense,https://catalog.gmu.edu/colleges-schools/education-human-development/kinesiology-sport-hospitality-management/athletic-training-ms/,1,1,1,1,1.0
+Q048,"How many total credits are required for Athletic Training, MS?",hybrid,https://catalog.gmu.edu/colleges-schools/education-human-development/kinesiology-sport-hospitality-management/athletic-training-ms/,1,1,1,1,1.0
+Q049,"How many total credits are required for Kinesiology, BS?",tfidf,https://catalog.gmu.edu/colleges-schools/education-human-development/kinesiology-sport-hospitality-management/kinesiology-bs/,2,1,1,1,0.5
+Q049,"How many total credits are required for Kinesiology, BS?",bm25,https://catalog.gmu.edu/colleges-schools/education-human-development/kinesiology-sport-hospitality-management/kinesiology-bs/,2,1,1,1,0.5
+Q049,"How many total credits are required for Kinesiology, BS?",dense,https://catalog.gmu.edu/colleges-schools/education-human-development/kinesiology-sport-hospitality-management/kinesiology-bs/,1,1,1,1,1.0
+Q049,"How many total credits are required for Kinesiology, BS?",hybrid,https://catalog.gmu.edu/colleges-schools/education-human-development/kinesiology-sport-hospitality-management/kinesiology-bs/,1,1,1,1,1.0
+Q050,"How many total credits are required for Kinesiology, MS?",tfidf,https://catalog.gmu.edu/colleges-schools/education-human-development/kinesiology-sport-hospitality-management/kinesiology-ms/,2,1,1,1,0.5
+Q050,"How many total credits are required for Kinesiology, MS?",bm25,https://catalog.gmu.edu/colleges-schools/education-human-development/kinesiology-sport-hospitality-management/kinesiology-ms/,1,1,1,1,1.0
+Q050,"How many total credits are required for Kinesiology, MS?",dense,https://catalog.gmu.edu/colleges-schools/education-human-development/kinesiology-sport-hospitality-management/kinesiology-ms/,1,1,1,1,1.0
+Q050,"How many total credits are required for Kinesiology, MS?",hybrid,https://catalog.gmu.edu/colleges-schools/education-human-development/kinesiology-sport-hospitality-management/kinesiology-ms/,1,1,1,1,1.0
+Q056,"According to AP.2.5, what does the GMU catalog state about Course Syllabi?",tfidf,https://catalog.gmu.edu/policies/academic/course-information/,1,1,1,1,1.0
+Q056,"According to AP.2.5, what does the GMU catalog state about Course Syllabi?",bm25,https://catalog.gmu.edu/policies/academic/course-information/,1,1,1,1,1.0
+Q056,"According to AP.2.5, what does the GMU catalog state about Course Syllabi?",dense,https://catalog.gmu.edu/policies/academic/course-information/,1,1,1,1,1.0
+Q056,"According to AP.2.5, what does the GMU catalog state about Course Syllabi?",hybrid,https://catalog.gmu.edu/policies/academic/course-information/,1,1,1,1,1.0
+Q057,"According to AP.4.1, what does the GMU catalog state about Application for Degree?",tfidf,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q057,"According to AP.4.1, what does the GMU catalog state about Application for Degree?",bm25,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q057,"According to AP.4.1, what does the GMU catalog state about Application for Degree?",dense,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q057,"According to AP.4.1, what does the GMU catalog state about Application for Degree?",hybrid,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q058,"According to AP.4.2, what does the GMU catalog state about Degree Conferral?",tfidf,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q058,"According to AP.4.2, what does the GMU catalog state about Degree Conferral?",bm25,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q058,"According to AP.4.2, what does the GMU catalog state about Degree Conferral?",dense,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q058,"According to AP.4.2, what does the GMU catalog state about Degree Conferral?",hybrid,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q059,"According to AP.4.2.1, what does the GMU catalog state about Definitions of Degree Components?",tfidf,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q059,"According to AP.4.2.1, what does the GMU catalog state about Definitions of Degree Components?",bm25,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q059,"According to AP.4.2.1, what does the GMU catalog state about Definitions of Degree Components?",dense,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q059,"According to AP.4.2.1, what does the GMU catalog state about Definitions of Degree Components?",hybrid,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q060,"According to AP.4.2.2, what does the GMU catalog state about Catalog Requirements for Degrees?",tfidf,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q060,"According to AP.4.2.2, what does the GMU catalog state about Catalog Requirements for Degrees?",bm25,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q060,"According to AP.4.2.2, what does the GMU catalog state about Catalog Requirements for Degrees?",dense,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q060,"According to AP.4.2.2, what does the GMU catalog state about Catalog Requirements for Degrees?",hybrid,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q061,"According to AP.4.3, what does the GMU catalog state about Graduation?",tfidf,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q061,"According to AP.4.3, what does the GMU catalog state about Graduation?",bm25,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q061,"According to AP.4.3, what does the GMU catalog state about Graduation?",dense,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q061,"According to AP.4.3, what does the GMU catalog state about Graduation?",hybrid,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q062,"According to AP.4.4, what does the GMU catalog state about Posthumous Conferrals?",tfidf,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q062,"According to AP.4.4, what does the GMU catalog state about Posthumous Conferrals?",bm25,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q062,"According to AP.4.4, what does the GMU catalog state about Posthumous Conferrals?",dense,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q062,"According to AP.4.4, what does the GMU catalog state about Posthumous Conferrals?",hybrid,https://catalog.gmu.edu/policies/academic/degree-application-conferral-graduation/,1,1,1,1,1.0
+Q063,"According to AP.3.9.1, what does the GMU catalog state about this policy?",tfidf,https://catalog.gmu.edu/policies/academic/grading/,4,0,1,1,0.25
+Q063,"According to AP.3.9.1, what does the GMU catalog state about this policy?",bm25,https://catalog.gmu.edu/policies/academic/grading/,4,0,1,1,0.25
+Q063,"According to AP.3.9.1, what does the GMU catalog state about this policy?",dense,https://catalog.gmu.edu/policies/academic/grading/,0,0,0,0,0.0
+Q063,"According to AP.3.9.1, what does the GMU catalog state about this policy?",hybrid,https://catalog.gmu.edu/policies/academic/grading/,9,0,0,1,0.1111111111111111
+Q064,"According to AP.3.1, what does the GMU catalog state about Undergraduate Grading?",tfidf,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q064,"According to AP.3.1, what does the GMU catalog state about Undergraduate Grading?",bm25,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q064,"According to AP.3.1, what does the GMU catalog state about Undergraduate Grading?",dense,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q064,"According to AP.3.1, what does the GMU catalog state about Undergraduate Grading?",hybrid,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q065,"According to AP.3.1.1, what does the GMU catalog state about Undergraduate Grading Scales?",tfidf,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q065,"According to AP.3.1.1, what does the GMU catalog state about Undergraduate Grading Scales?",bm25,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q065,"According to AP.3.1.1, what does the GMU catalog state about Undergraduate Grading Scales?",dense,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q065,"According to AP.3.1.1, what does the GMU catalog state about Undergraduate Grading Scales?",hybrid,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q066,"According to AP.3.2, what does the GMU catalog state about Graduate Grading?",tfidf,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q066,"According to AP.3.2, what does the GMU catalog state about Graduate Grading?",bm25,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q066,"According to AP.3.2, what does the GMU catalog state about Graduate Grading?",dense,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q066,"According to AP.3.2, what does the GMU catalog state about Graduate Grading?",hybrid,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q067,"According to AP.3.2.1, what does the GMU catalog state about Graduate Grading Scales?",tfidf,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q067,"According to AP.3.2.1, what does the GMU catalog state about Graduate Grading Scales?",bm25,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q067,"According to AP.3.2.1, what does the GMU catalog state about Graduate Grading Scales?",dense,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q067,"According to AP.3.2.1, what does the GMU catalog state about Graduate Grading Scales?",hybrid,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q068,"According to AP.6.6, what does the GMU catalog state about this policy?",tfidf,https://catalog.gmu.edu/policies/academic/grading/,0,0,0,0,0.0
+Q068,"According to AP.6.6, what does the GMU catalog state about this policy?",bm25,https://catalog.gmu.edu/policies/academic/grading/,0,0,0,0,0.0
+Q068,"According to AP.6.6, what does the GMU catalog state about this policy?",dense,https://catalog.gmu.edu/policies/academic/grading/,0,0,0,0,0.0
+Q068,"According to AP.6.6, what does the GMU catalog state about this policy?",hybrid,https://catalog.gmu.edu/policies/academic/grading/,0,0,0,0,0.0
+Q069,"According to AP.3.3, what does the GMU catalog state about Additional Undergraduate and Graduate Grade Notations?",tfidf,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q069,"According to AP.3.3, what does the GMU catalog state about Additional Undergraduate and Graduate Grade Notations?",bm25,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q069,"According to AP.3.3, what does the GMU catalog state about Additional Undergraduate and Graduate Grade Notations?",dense,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q069,"According to AP.3.3, what does the GMU catalog state about Additional Undergraduate and Graduate Grade Notations?",hybrid,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q070,"According to AP.1.5.6, what does the GMU catalog state about Enrolling for Credit Without Grade Points (Satisfactory/No Credit)?",tfidf,https://catalog.gmu.edu/policies/academic/grading/,2,1,1,1,0.5
+Q070,"According to AP.1.5.6, what does the GMU catalog state about Enrolling for Credit Without Grade Points (Satisfactory/No Credit)?",bm25,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q070,"According to AP.1.5.6, what does the GMU catalog state about Enrolling for Credit Without Grade Points (Satisfactory/No Credit)?",dense,https://catalog.gmu.edu/policies/academic/grading/,2,1,1,1,0.5
+Q070,"According to AP.1.5.6, what does the GMU catalog state about Enrolling for Credit Without Grade Points (Satisfactory/No Credit)?",hybrid,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q071,"According to AP.6.4.4, what does the GMU catalog state about this policy?",tfidf,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q071,"According to AP.6.4.4, what does the GMU catalog state about this policy?",bm25,https://catalog.gmu.edu/policies/academic/grading/,9,0,0,1,0.1111111111111111
+Q071,"According to AP.6.4.4, what does the GMU catalog state about this policy?",dense,https://catalog.gmu.edu/policies/academic/grading/,0,0,0,0,0.0
+Q071,"According to AP.6.4.4, what does the GMU catalog state about this policy?",hybrid,https://catalog.gmu.edu/policies/academic/grading/,0,0,0,0,0.0
+Q072,"According to AP.6.4.4.1, what does the GMU catalog state about this policy?",tfidf,https://catalog.gmu.edu/policies/academic/grading/,0,0,0,0,0.0
+Q072,"According to AP.6.4.4.1, what does the GMU catalog state about this policy?",bm25,https://catalog.gmu.edu/policies/academic/grading/,0,0,0,0,0.0
+Q072,"According to AP.6.4.4.1, what does the GMU catalog state about this policy?",dense,https://catalog.gmu.edu/policies/academic/grading/,0,0,0,0,0.0
+Q072,"According to AP.6.4.4.1, what does the GMU catalog state about this policy?",hybrid,https://catalog.gmu.edu/policies/academic/grading/,0,0,0,0,0.0
+Q073,"According to AP.3.4, what does the GMU catalog state about Midterm Reports?",tfidf,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q073,"According to AP.3.4, what does the GMU catalog state about Midterm Reports?",bm25,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q073,"According to AP.3.4, what does the GMU catalog state about Midterm Reports?",dense,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q073,"According to AP.3.4, what does the GMU catalog state about Midterm Reports?",hybrid,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q074,"According to AP.3.5, what does the GMU catalog state about Final Grades?",tfidf,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q074,"According to AP.3.5, what does the GMU catalog state about Final Grades?",bm25,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q074,"According to AP.3.5, what does the GMU catalog state about Final Grades?",dense,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q074,"According to AP.3.5, what does the GMU catalog state about Final Grades?",hybrid,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q075,"According to AP.3.6, what does the GMU catalog state about Transcripts?",tfidf,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q075,"According to AP.3.6, what does the GMU catalog state about Transcripts?",bm25,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0
+Q075,"According to AP.3.6, what does the GMU catalog state about Transcripts?",dense,https://catalog.gmu.edu/policies/academic/grading/,2,1,1,1,0.5
+Q075,"According to AP.3.6, what does the GMU catalog state about Transcripts?",hybrid,https://catalog.gmu.edu/policies/academic/grading/,1,1,1,1,1.0

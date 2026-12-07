@@ -1,0 +1,7 @@
+{
+  "threshold": 0.7108182907104492,
+  "balanced_accuracy": 0.9333333333333333,
+  "unanswerable_refusal_recall": 1.0,
+  "answerable_acceptance_recall": 0.8666666666666667,
+  "development_questions": 20
+}
